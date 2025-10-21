@@ -170,4 +170,75 @@ Public Class frmRelatorioVencimento
         Next
     End Sub
 
+    ' Botão: Exportar para PDF
+    Private Sub btnExportarPDF_Click(sender As Object, e As EventArgs) Handles btnExportarPDF.Click
+        Try
+            ' Define o caminho do arquivo PDF na área de trabalho
+            Dim caminhoPDF As String = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), "RelatorioVencimentos.pdf")
+
+            ' Cria o documento PDF com margens
+            Dim doc As New iTextSharp.text.Document(iTextSharp.text.PageSize.A4, 40, 40, 40, 40)
+            iTextSharp.text.pdf.PdfWriter.GetInstance(doc, New FileStream(caminhoPDF, FileMode.Create))
+
+            ' Abre o documento para escrita
+            doc.Open()
+
+            ' Adiciona título centralizado
+            Dim fonteTitulo As New iTextSharp.text.Font(iTextSharp.text.Font.FontFamily.HELVETICA, 16, iTextSharp.text.Font.BOLD)
+            Dim titulo As New iTextSharp.text.Paragraph("Relatório de Vencimentos", fonteTitulo)
+            titulo.Alignment = iTextSharp.text.Element.ALIGN_CENTER
+            titulo.SpacingAfter = 20
+            doc.Add(titulo)
+
+            ' Cria tabela com o número de colunas do DataGridView
+            Dim tabela As New iTextSharp.text.pdf.PdfPTable(dgvRelatorio.Columns.Count)
+            tabela.WidthPercentage = 100
+
+            ' Adiciona cabeçalhos da tabela com fundo cinza
+            For Each col As DataGridViewColumn In dgvRelatorio.Columns
+                Dim celulaCabecalho As New iTextSharp.text.pdf.PdfPCell(New iTextSharp.text.Phrase(col.HeaderText))
+                celulaCabecalho.BackgroundColor = iTextSharp.text.BaseColor.LIGHT_GRAY
+                tabela.AddCell(celulaCabecalho)
+            Next
+
+            ' Adiciona dados das linhas com cores conforme alerta
+            For Each row As DataGridViewRow In dgvRelatorio.Rows
+                ' Determina cor de fundo com base no alerta
+                Dim corFundo As iTextSharp.text.BaseColor = iTextSharp.text.BaseColor.WHITE
+                Dim alertaTexto As String = row.Cells("alerta").Value?.ToString()
+
+                Select Case alertaTexto
+                    Case "🔴 Vencido"
+                        corFundo = iTextSharp.text.BaseColor.RED
+                    Case "🟠 Até 7 dias"
+                        corFundo = New iTextSharp.text.BaseColor(255, 165, 0) ' Laranja
+                    Case "🟡 Até 15 dias"
+                        corFundo = iTextSharp.text.BaseColor.YELLOW
+                    Case "🟢 Em dia"
+                        corFundo = New iTextSharp.text.BaseColor(144, 238, 144) ' Verde claro
+                End Select
+
+                ' Adiciona células com cor de fundo
+                For Each cell As DataGridViewCell In row.Cells
+                    Dim textoCelula As String = If(cell.Value IsNot Nothing, cell.Value.ToString(), "")
+                    Dim celulaPDF As New iTextSharp.text.pdf.PdfPCell(New iTextSharp.text.Phrase(textoCelula))
+                    celulaPDF.BackgroundColor = corFundo
+                    tabela.AddCell(celulaPDF)
+                Next
+            Next
+
+            ' Adiciona a tabela ao documento
+            doc.Add(tabela)
+
+            ' Fecha o documento
+            doc.Close()
+
+            ' Abre o PDF automaticamente
+            Process.Start("explorer.exe", caminhoPDF)
+
+        Catch ex As Exception
+            MessageBox.Show("Erro ao exportar PDF: " & ex.Message)
+        End Try
+    End Sub
+
 End Class

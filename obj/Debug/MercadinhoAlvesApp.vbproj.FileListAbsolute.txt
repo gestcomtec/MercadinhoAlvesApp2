@@ -2,13 +2,17 @@ D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\MercadinhoA
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\MercadinhoAlvesApp.exe
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\MercadinhoAlvesApp.pdb
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\MercadinhoAlvesApp.xml
+D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\BouncyCastle.Cryptography.dll
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\EntityFramework.dll
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\EntityFramework.SqlServer.dll
+D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\itextsharp.dll
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\System.Data.SQLite.dll
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\System.Data.SQLite.EF6.dll
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\System.Data.SQLite.Linq.dll
+D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\BouncyCastle.Cryptography.xml
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\EntityFramework.xml
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\EntityFramework.SqlServer.xml
+D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\itextsharp.xml
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\bin\Debug\System.Data.SQLite.xml
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\obj\Debug\MercadinhoAlvesApp.vbproj.AssemblyReference.cache
 D:\projetofacepe2025\MercadinhoAlvesApp\MercadinhoAlvesApp\obj\Debug\MercadinhoAlvesApp.frmCadastroProduto.resources

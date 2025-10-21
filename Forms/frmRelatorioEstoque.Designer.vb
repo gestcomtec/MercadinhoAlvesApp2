@@ -29,10 +29,11 @@ Partial Class frmRelatorioEstoque
         '
         'dgvEstoque
         '
+        Me.dgvEstoque.BackgroundColor = System.Drawing.SystemColors.ActiveCaptionText
         Me.dgvEstoque.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        Me.dgvEstoque.Location = New System.Drawing.Point(36, 211)
+        Me.dgvEstoque.Location = New System.Drawing.Point(36, 103)
         Me.dgvEstoque.Name = "dgvEstoque"
-        Me.dgvEstoque.Size = New System.Drawing.Size(715, 150)
+        Me.dgvEstoque.Size = New System.Drawing.Size(715, 258)
         Me.dgvEstoque.TabIndex = 0
         '
         'btnVoltar

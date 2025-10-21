@@ -29,6 +29,7 @@ Partial Class frmRelatorioVencimento
         Me.btnEmDia = New System.Windows.Forms.Button()
         Me.btnVoltar = New System.Windows.Forms.Button()
         Me.btnExportar = New System.Windows.Forms.Button()
+        Me.btnExportarPDF = New System.Windows.Forms.Button()
         CType(Me.dgvRelatorio, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -87,18 +88,28 @@ Partial Class frmRelatorioVencimento
         '
         'btnExportar
         '
-        Me.btnExportar.Location = New System.Drawing.Point(533, 125)
+        Me.btnExportar.Location = New System.Drawing.Point(646, 36)
         Me.btnExportar.Name = "btnExportar"
-        Me.btnExportar.Size = New System.Drawing.Size(75, 23)
+        Me.btnExportar.Size = New System.Drawing.Size(87, 57)
         Me.btnExportar.TabIndex = 6
-        Me.btnExportar.Text = "Exportar"
+        Me.btnExportar.Text = "Exportar EXCEL"
         Me.btnExportar.UseVisualStyleBackColor = True
+        '
+        'btnExportarPDF
+        '
+        Me.btnExportarPDF.Location = New System.Drawing.Point(646, 99)
+        Me.btnExportarPDF.Name = "btnExportarPDF"
+        Me.btnExportarPDF.Size = New System.Drawing.Size(87, 56)
+        Me.btnExportarPDF.TabIndex = 7
+        Me.btnExportarPDF.Text = "Exportar PDF"
+        Me.btnExportarPDF.UseVisualStyleBackColor = True
         '
         'frmRelatorioVencimento
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.btnExportarPDF)
         Me.Controls.Add(Me.btnExportar)
         Me.Controls.Add(Me.btnVoltar)
         Me.Controls.Add(Me.btnEmDia)
@@ -121,4 +132,5 @@ Partial Class frmRelatorioVencimento
     Friend WithEvents btnEmDia As Button
     Friend WithEvents btnVoltar As Button
     Friend WithEvents btnExportar As Button
+    Friend WithEvents btnExportarPDF As Button
 End Class

@@ -32,5 +32,15 @@ MercadinhoAlvesApp
   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
 </summary>
 </member>
+<member name="P:MercadinhoAlvesApp.My.Resources.Resources.MercadinhoAlves2">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:MercadinhoAlvesApp.My.Resources.Resources.MercadinhoAlves3">
+<summary>
+  Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+</summary>
+</member>
 </members>
 </doc>

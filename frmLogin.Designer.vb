@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
 Partial Class frmLogin
     Inherits System.Windows.Forms.Form
 
     'Descartar substituições de formulário para limpar a lista de componentes.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,7 +20,7 @@ Partial Class frmLogin
     'OBSERVAÇÃO: o procedimento a seguir é exigido pelo Windows Form Designer
     'Pode ser modificado usando o Windows Form Designer.  
     'Não o modifique usando o editor de códigos.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         Me.txtUsername = New System.Windows.Forms.TextBox()
         Me.txtSenha = New System.Windows.Forms.TextBox()
@@ -46,6 +46,7 @@ Partial Class frmLogin
         '
         'btnEntrar
         '
+        Me.btnEntrar.Cursor = System.Windows.Forms.Cursors.Hand
         Me.btnEntrar.Location = New System.Drawing.Point(60, 184)
         Me.btnEntrar.Name = "btnEntrar"
         Me.btnEntrar.Size = New System.Drawing.Size(75, 23)
@@ -76,7 +77,7 @@ Partial Class frmLogin
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.SystemColors.ControlDark
-        Me.BackgroundImage = Global.MercadinhoAlvesApp.My.Resources.Resources.MercadinhoAlves1
+        Me.BackgroundImage = Global.MercadinhoAlvesApp.My.Resources.Resources.MercadinhoAlves3
         Me.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch
         Me.ClientSize = New System.Drawing.Size(800, 450)
         Me.Controls.Add(Me.Label2)
@@ -84,6 +85,7 @@ Partial Class frmLogin
         Me.Controls.Add(Me.btnEntrar)
         Me.Controls.Add(Me.txtSenha)
         Me.Controls.Add(Me.txtUsername)
+        Me.DoubleBuffered = True
         Me.Name = "frmLogin"
         Me.Text = "Mercadinho Alves"
         Me.WindowState = System.Windows.Forms.FormWindowState.Maximized
